@@ -1,0 +1,37 @@
+{
+  "name": "clyancer/cy_content_statistics",
+  "type": "typo3-cms-extension",
+  "license": "GPL-2.0-or-later",
+  "description": "Simple statistic from your content",
+  "authors": [
+    {
+      "name": "C. Gogolin",
+      "role": "Developer"
+    },
+    {
+      "name": "P. Neumann",
+      "role": "Developer"
+    },
+    {
+      "name": "C. Gogolin",
+      "role": "Product Manager"
+    },
+    {
+      "name": "P. Neumann",
+      "role": "Product Manager"
+    }
+  ],
+  "require": {
+    "typo3/cms-core": "^13.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cylancer\\CyContentStatistics\\": "Classes/"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "cycontentstatistics"
+    }
+  }
+}
