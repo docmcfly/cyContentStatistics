@@ -1,5 +1,5 @@
 {
-  "name": "clyancer/cy_content_statistics",
+  "name": "cylancer/cy_content_statistics",
   "type": "typo3-cms-extension",
   "license": "GPL-2.0-or-later",
   "description": "Simple statistic from your content",
@@ -9,15 +9,7 @@
       "role": "Developer"
     },
     {
-      "name": "P. Neumann",
-      "role": "Developer"
-    },
-    {
       "name": "C. Gogolin",
-      "role": "Product Manager"
-    },
-    {
-      "name": "P. Neumann",
       "role": "Product Manager"
     }
   ],
