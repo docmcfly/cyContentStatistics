@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang_be_statistics.xlf" date="2020-01-09T21:28:55Z" product-name="cyContentStatistic">
+		<header />
+		<body>
+			<trans-unit id="plugin.name">
+				<source>Statistic chart</source>
+				<target state="tanslated">Statistik-Diagramm</target>
+			</trans-unit>
+			<trans-unit id="plugin.description">
+				<source>Displays statistics of the displayed page. For example, how many headings are there?</source>
+				<target state="tanslated">"Zeigt eine Statistik der angezeigten Seite an. Bspw. Wie viele Überschriften gibt es?",</target>
+			</trans-unit>
+			<trans-unit id="flexforms_general.title">
+				<source>Common</source>
+				<target state="tanslated">Allgemein</target>
+			</trans-unit>
+			<trans-unit id="flexforms_general.configuration">
+				<source>Configuration</source>
+				<target state="tanslated">Konfigurationen</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType">
+				<source>Chart type</source>
+				<target state="tanslated">Diagrammtyp</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.maxHeight">
+				<source>Maximum height</source>
+				<target state="tanslated">Maximale Höhe</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.hideZeroValues">
+				<source>Hide zero values</source>
+				<target state="tanslated">Nullwerte ausblenden</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.tooltipDisplaysSummary">
+				<source>The diagram value tooltip display the hit summary</source>
+				<target state="tanslated">Der Wert-Tooltip in Diagramm zeigt die Gesamt-Treffersumme an</target>
+			</trans-unit>
+
+			<trans-unit id="flexform_settings.chartType.barChart">
+				<source>Bar chart</source>
+				<target state="tanslated">Balkendiagramm</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType.doughnut">
+				<source>Doughnut chart</source>
+				<target state="tanslated">Kreisdiagramm</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType.line">
+				<source>Line chart</source>
+				<target state="tanslated">Linendiagramm</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType.polar">
+				<source>Polar Area Chart</source>
+				<target state="tanslated">Polardiagramm</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType.radar">
+				<source>Radar chart</source>
+				<target state="tanslated">Radardiagramm</target>
+			</trans-unit>
+
+			<trans-unit id="flexform_settings.section.categories">
+				<source>Categories</source>
+				<target state="tanslated">Kategorien</target>
+			</trans-unit>
+
+			<trans-unit id="flexform_settings.section.category">
+				<source>Category</source>
+				<target state="tanslated">Kategorie</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.section.category.title">
+				<source>Category name</source>
+				<target state="tanslated">Kategoriename</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.section.category.regexRule">
+				<source>Rule (Regular experession)</source>
+				<target state="tanslated">Regel (Regulärer Ausdruck)</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.section.category.regexRule.description">
+				<source>Rule (Regular experession)</source>
+				<target state="tanslated">Mit dieser Regel kann man festlegen, wodran man die Kategorie erkennen kann.</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.section.category.color">
+				<source>Category color</source>
+				<target state="tanslated">Kategoriefarbe</target>
+			</trans-unit>
+
+		</body>
+	</file>
+</xliff>

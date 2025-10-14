@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang.xlf" date="2020-01-09T21:28:55Z" product-name="cyContentStatistic">
+		<header />
+		<body>
+			<trans-unit id="tooltipSummaryText">
+				<source>of {summary}</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
