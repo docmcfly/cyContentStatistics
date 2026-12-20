@@ -1,16 +1,22 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang_be_statistics.xlf" date="2020-01-09T21:28:55Z" product-name="cyContentStatistic">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang_be_statistics.xlf" product-name="cy_content_statistics">
+		<header/>
 		<body>
+			<trans-unit id="plugin.group">
+				<source>Content statistics</source>
+			</trans-unit>
 			<trans-unit id="plugin.name">
-				<source>Statistic chart</source>
+				<source>Statistics chart</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>Displays statistics of the displayed page. For example, how many headings are there?</source>
+				<source>Shows a chart with statistics about the content of the page, for example how many headings it contains.</source>
+			</trans-unit>
+			<trans-unit id="tab.settings">
+				<source>Common settings</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.title">
-				<source>Common</source>
+				<source>General</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.configuration">
 				<source>Configuration</source>
@@ -19,16 +25,23 @@
 				<source>Chart type</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.maxHeight">
-				<source>Maximum height</source>
+				<source>Height (pixels)</source>
+			</trans-unit>
+			<trans-unit id="flexform_settings.maxHeight.description">
+				<source>Fixed height of the chart. 0: the height follows the width.</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.hideZeroValues">
 				<source>Hide zero values</source>
 			</trans-unit>
-			<trans-unit id="flexform_settings.tooltipDisplaysSummary">
-				<source>The diagram value tooltip display the hit summary</source>
-				<target state="tanslated">Der Wert-Tooltip in Diagramm zeigt die Gesamt-Treffersumme an</target>
+			<trans-unit id="flexform_settings.hideZeroValues.description">
+				<source>Categories without any hit are not shown in the chart.</source>
 			</trans-unit>
-
+			<trans-unit id="flexform_settings.tooltipDisplaysSummary">
+				<source>Total in tooltip</source>
+			</trans-unit>
+			<trans-unit id="flexform_settings.tooltipDisplaysSummary.description">
+				<source>The tooltip of a value also shows the total number of hits, for example "3 of 12".</source>
+			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.bar">
 				<source>Bar chart</source>
 			</trans-unit>
@@ -39,16 +52,14 @@
 				<source>Line chart</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.polar">
-				<source>Polar Area Chart</source>
+				<source>Polar area chart</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.radar">
 				<source>Radar chart</source>
 			</trans-unit>
-
 			<trans-unit id="flexform_settings.section.categories">
 				<source>Categories</source>
 			</trans-unit>
-
 			<trans-unit id="flexform_settings.section.category">
 				<source>Category</source>
 			</trans-unit>
@@ -56,15 +67,14 @@
 				<source>Category name</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.regexRule">
-				<source>Rule (Regular experession)</source>
+				<source>Rule (regular expression)</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.regexRule.description">
-				<source>Rule (Regular experession)</source>
+				<source>Defines how the category is recognized: a regular expression (without delimiters) whose matches are counted in the HTML of the page. Line breaks are removed before counting. Examples: &lt;h2[ &gt;] counts h2 headings, &lt;img[ &gt;] counts images.</source>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.color">
 				<source>Category color</source>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>
