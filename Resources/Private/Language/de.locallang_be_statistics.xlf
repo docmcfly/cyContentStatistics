@@ -1,88 +1,104 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang_be_statistics.xlf" date="2020-01-09T21:28:55Z" product-name="cyContentStatistic">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_content_statistics/Resources/Private/Language/locallang_be_statistics.xlf" product-name="cy_content_statistics">
+		<header/>
 		<body>
+			<trans-unit id="plugin.group">
+				<source>Content statistics</source>
+				<target state="translated">Inhaltsstatistiken</target>
+			</trans-unit>
 			<trans-unit id="plugin.name">
-				<source>Statistic chart</source>
-				<target state="tanslated">Statistik-Diagramm</target>
+				<source>Statistics chart</source>
+				<target state="translated">Statistikdiagramm</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>Displays statistics of the displayed page. For example, how many headings are there?</source>
-				<target state="tanslated">"Zeigt eine Statistik der angezeigten Seite an. Bspw. Wie viele Überschriften gibt es?",</target>
+				<source>Shows a chart with statistics about the content of the page, for example how many headings it contains.</source>
+				<target state="translated">Zeigt ein Diagramm mit einer Statistik über den Inhalt der Seite, z. B. wie viele Überschriften sie enthält.</target>
+			</trans-unit>
+			<trans-unit id="tab.settings">
+				<source>Common settings</source>
+				<target state="translated">Einstellungen</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.title">
-				<source>Common</source>
-				<target state="tanslated">Allgemein</target>
+				<source>General</source>
+				<target state="translated">Allgemein</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.configuration">
 				<source>Configuration</source>
-				<target state="tanslated">Konfigurationen</target>
+				<target state="translated">Konfiguration</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType">
 				<source>Chart type</source>
-				<target state="tanslated">Diagrammtyp</target>
+				<target state="translated">Diagrammtyp</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.maxHeight">
-				<source>Maximum height</source>
-				<target state="tanslated">Maximale Höhe</target>
+				<source>Height (pixels)</source>
+				<target state="translated">Höhe (Pixel)</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.maxHeight.description">
+				<source>Fixed height of the chart. 0: the height follows the width.</source>
+				<target state="translated">Feste Höhe des Diagramms. 0: Die Höhe richtet sich nach der Breite.</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.hideZeroValues">
 				<source>Hide zero values</source>
-				<target state="tanslated">Nullwerte ausblenden</target>
+				<target state="translated">Nullwerte ausblenden</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.hideZeroValues.description">
+				<source>Categories without any hit are not shown in the chart.</source>
+				<target state="translated">Kategorien ohne Treffer erscheinen nicht im Diagramm.</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.tooltipDisplaysSummary">
-				<source>The diagram value tooltip display the hit summary</source>
-				<target state="tanslated">Der Wert-Tooltip in Diagramm zeigt die Gesamt-Treffersumme an</target>
+				<source>Total in tooltip</source>
+				<target state="translated">Gesamtzahl im Tooltip</target>
 			</trans-unit>
-
-			<trans-unit id="flexform_settings.chartType.barChart">
+			<trans-unit id="flexform_settings.tooltipDisplaysSummary.description">
+				<source>The tooltip of a value also shows the total number of hits, for example "3 of 12".</source>
+				<target state="translated">Der Tooltip eines Werts zeigt zusätzlich die Gesamtzahl aller Treffer, z. B. „3 von 12“.</target>
+			</trans-unit>
+			<trans-unit id="flexform_settings.chartType.bar">
 				<source>Bar chart</source>
-				<target state="tanslated">Balkendiagramm</target>
+				<target state="translated">Balkendiagramm</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.doughnut">
 				<source>Doughnut chart</source>
-				<target state="tanslated">Kreisdiagramm</target>
+				<target state="translated">Ringdiagramm</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.line">
 				<source>Line chart</source>
-				<target state="tanslated">Linendiagramm</target>
+				<target state="translated">Liniendiagramm</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.polar">
-				<source>Polar Area Chart</source>
-				<target state="tanslated">Polardiagramm</target>
+				<source>Polar area chart</source>
+				<target state="translated">Polardiagramm</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.chartType.radar">
 				<source>Radar chart</source>
-				<target state="tanslated">Radardiagramm</target>
+				<target state="translated">Radardiagramm</target>
 			</trans-unit>
-
 			<trans-unit id="flexform_settings.section.categories">
 				<source>Categories</source>
-				<target state="tanslated">Kategorien</target>
+				<target state="translated">Kategorien</target>
 			</trans-unit>
-
 			<trans-unit id="flexform_settings.section.category">
 				<source>Category</source>
-				<target state="tanslated">Kategorie</target>
+				<target state="translated">Kategorie</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.title">
 				<source>Category name</source>
-				<target state="tanslated">Kategoriename</target>
+				<target state="translated">Kategoriename</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.regexRule">
-				<source>Rule (Regular experession)</source>
-				<target state="tanslated">Regel (Regulärer Ausdruck)</target>
+				<source>Rule (regular expression)</source>
+				<target state="translated">Regel (regulärer Ausdruck)</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.regexRule.description">
-				<source>Rule (Regular experession)</source>
-				<target state="tanslated">Mit dieser Regel kann man festlegen, wodran man die Kategorie erkennen kann.</target>
+				<source>Defines how the category is recognized: a regular expression (without delimiters) whose matches are counted in the HTML of the page. Line breaks are removed before counting. Examples: &lt;h2[ &gt;] counts h2 headings, &lt;img[ &gt;] counts images.</source>
+				<target state="translated">Legt fest, woran die Kategorie erkannt wird: ein regulärer Ausdruck (ohne Begrenzer), dessen Treffer im HTML der Seite gezählt werden. Zeilenumbrüche werden vorher entfernt. Beispiele: &lt;h2[ &gt;] zählt h2-Überschriften, &lt;img[ &gt;] zählt Bilder.</target>
 			</trans-unit>
 			<trans-unit id="flexform_settings.section.category.color">
 				<source>Category color</source>
-				<target state="tanslated">Kategoriefarbe</target>
+				<target state="translated">Kategoriefarbe</target>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>

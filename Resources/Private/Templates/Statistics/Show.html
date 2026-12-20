@@ -1,38 +1,16 @@
-<!DOCTYPE html PUBLIC "-//WC//DTD XHTML . Strict//EN" "http://www.w.org/TR/xhtml/DTD/xhtml-strict.dtd">
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"
-  xmlns="http://www.w.org//xhtml" xml:lang="en" lang="en">
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
 
-<head>
-  <meta http-equiv="content-type" content="text/html;charset=utf-8" />
-</head>
+<f:layout name="Default" />
+<f:section name="main">
 
-<body>
-  <f:layout name="Default" />
-  <f:section name="main">
-
-    <f:format.raw>
-      <script defer="defer">
-        const chartType = "{chartType}"
-        const categories = {categories}
-        const maxHeight = {maxHeight}
-        const hideZeroValues = {hideZeroValues}
-        const tooltipSummaryText = '<f:if condition="{tooltipDisplaysSummary}"><f:translate key="tooltipSummaryText" /></f:if>'
-      </script>
-    </f:format.raw>
-
-    <div id="diagram-container">
-      <canvas id="chartCanvas" width="400" {f:if(condition:'maxHeight> 0', then:'height="{maxHeight}" ')}></canvas>
+    <div class="cy-content-statistics-chart" data-config="{config}">
+        <canvas></canvas>
     </div>
-    <f:asset.script identifier="chart.min.js" defer="defer"
-      src="EXT:cy_content_statistics/Resources/Public/JavaScript/chart.min.js" />
 
-    <!-- <f:asset.script identifier="charts.js" priority="true" defer="defer"
-      src="EXT:cy_content_statistics/Resources/Public/JavaScript/charts.js" /> -->
-
-
-
-
-  </f:section>
-</body>
+    <f:asset.script identifier="cyContentStatisticsChartJs"
+        src="EXT:cy_content_statistics/Resources/Public/JavaScript/chart.min.js" />
+    <f:asset.script identifier="cyContentStatisticsCharts"
+        src="EXT:cy_content_statistics/Resources/Public/JavaScript/charts.js" />
+</f:section>
 
 </html>

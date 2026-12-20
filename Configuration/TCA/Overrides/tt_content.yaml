@@ -1,7 +1,0 @@
-tt_content:
-  types:
-    list:
-      subtypes:
-        cycontentstatistics_statistics:
-          flexformDS:
-            default: EXT:cy_content_statistics/Configuration/FlexForms/flexform_statistics.xml
